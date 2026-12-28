@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="./assets/Cyberpunk Radar Watch Animation"
+<img src="./assets/Cyberpunk Radar Watch Animation.gif"
      width="100%"
      alt="TECH ERROR Cybersecurity Banner"/>
 
