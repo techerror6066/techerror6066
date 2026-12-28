@@ -15,7 +15,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=techerror6066&label=SYSTEM+VISITORS&color=00ff41&style=for-the-badge"/>
+
 
 </div>
 
