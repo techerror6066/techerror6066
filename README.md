@@ -23,7 +23,7 @@
 
 <!-- ================= WHO AM I ================= -->
 
-<h2 align="center">🟢 WHOAMI</h2>
+<h2 align="center">🟢 WHO AM I</h2>
 
 ```bash
 ┌──(techerror㉿github)-[~]
